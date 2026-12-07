@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Task 2 · Flexbox layout",
+    "slug": "rn-task-2-flexbox-layout",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0b1020",
+    "ios": { "supportsTablet": true },
+    "android": { "predictiveBackGestureEnabled": false }
+  }
+}
